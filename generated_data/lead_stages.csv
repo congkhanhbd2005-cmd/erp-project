@@ -1,0 +1,6 @@
+﻿id,name,display_order,probability_percent,color_code
+1,new,1,10,#3498db
+2,site_survey,2,30,#4A90E2
+3,proposition,3,60,#F5A623
+4,won,4,100,#7ED321
+5,lost,5,0,#D0021B
